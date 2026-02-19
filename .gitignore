@@ -1,0 +1,42 @@
+# --- macOS System Files ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# --- AI & Agentic Tooling ---
+# Ignore local logs or history from tools like Cline or Aider
+.aider*
+.cline/
+*.log
+# If you use local LLM configs or API keys for testing
+.env
+.python-version
+
+# --- Python / Data Science (If using scripts to parse CSVs) ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.ipynb_checkpoints/
+
+# --- DevOps & Database (If using Liquibase/Flyway/Terraform) ---
+# Ignore local DB state but keep the migration files
+.terraform/
+*.tfstate
+*.tfstate.backup
+liquibase.properties
+
+# --- Text Editor / IDE ---
+.vscode/
+# Keep extensions.json if you want to share recommended AI extensions
+!.vscode/extensions.json
+.idea/
+
+# --- Database Files to TRACK ---
+# We explicitly do NOT ignore CSV or TXT because that is the point of this repo
+# But we might ignore large temporary exports or Access lock files
+*.ldb
+*.laccdb
